@@ -1,4 +1,4 @@
-from flask import Flask, request, render_template_string, redirect
+8from flask import Flask, request, render_template_string, redirect
 import sqlite3
 app = Flask(__name__)
 def clasificar_ia(texto):
