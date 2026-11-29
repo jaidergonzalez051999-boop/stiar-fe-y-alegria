@@ -53,7 +53,7 @@ def guardar():
     conn.close()
             mensaje = f"Nuevo reporte Fe y Alegria PC: {pc} Nombre: {nombre} Problema: {problema} - Categoria: {categoria}"
     from urllib.parse import quote
-    return redirect(f"https://wa.me/5842493892898?text={quote(mensaje)}")
+    return redirect(f"https://wa.me/584249393888?text={quote(mensaje)}")
     
     
 
