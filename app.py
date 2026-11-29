@@ -51,7 +51,7 @@ def guardar():
     conn.execute("INSERT INTO reportes (pc, nombre, problema, categoria) VALUES (?,?,?,?)", (pc, nombre, problema, categoria))
     conn.commit()
     conn.close()
-    mensaje = f"Nuevo reporte Fe y Alegria\n\nPC: {numero_pc}\nNombre: {nombre}\nProblema: {problema}\nCategoria: {categoria}"
+    mensaje = f"Nuevo reporte Fe y Alegria\n\nPC: {pc}\nNombre: {nombre}\nProblema: {problema}\nCategoria: {categoria}"
     from urllib.parse import quote
     return redirect(f"https://wa.me/584249393888?text={quote(mensaje)}")
     
