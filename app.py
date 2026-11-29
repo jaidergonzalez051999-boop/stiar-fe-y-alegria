@@ -51,9 +51,11 @@ def guardar():
     conn.execute("INSERT INTO reportes (pc, nombre, problema, categoria) VALUES (?,?,?,?)", (pc, nombre, problema, categoria))
     conn.commit()
     conn.close()
-        mensaje = f"Nuevo reporte Fe y Alegria - PC: {pc} - Nombre: {nombre} - Problema: {problema} - Categoria: {categoria}"
+            mensaje = f"Nuevo reporte Fe y Alegria PC: {pc} Nombre: {nombre} Problema: {problema} - Categoria: {categoria}"
     from urllib.parse import quote
-    return redirect("https://wa.me/584249393888?text=" + quote(mensaje))
+    return redirect(f"https://wa.me/5842493892898?text={quote(mensaje)}")
+    
+    
 
 @app.route('/borrar/<int:id>')
 def borrar(id):
